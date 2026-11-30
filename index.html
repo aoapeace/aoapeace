@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -50,6 +51,15 @@
             <div class="hero-actions">
               <a class="button primary" href="#projects">View work</a>
               <a class="button secondary" href="contact.html">Start a project</a>
+              <button
+                class="button secondary"
+                id="spotlight-toggle"
+                type="button"
+                aria-expanded="true"
+                aria-controls="spotlight-details"
+              >
+                Hide featured details
+              </button>
             </div>
           </div>
 
@@ -58,7 +68,7 @@
               <span>Featured Focus</span>
               <strong>Responsive web systems</strong>
             </div>
-            <div class="mini-details">
+            <div class="mini-details" id="spotlight-details">
               <p>Design systems built to be flexible, clear, and easy to scale.</p>
             </div>
           </div>
