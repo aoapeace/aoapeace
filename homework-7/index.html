@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A small interactive tracker for celebrating everyday wins.">
+  <title>Little Wins | Daily Spark</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">A LITTLE SPACE FOR PROGRESS</p>
+      <h1>Small steps.<br><span>Bright days.</span></h1>
+      <p class="intro">Big things begin with one little win. Choose a next step, add it to your list, and give yourself credit for showing up.</p>
+    </header>
+
+    <section class="card encouragement-card" aria-labelledby="encouragement-heading">
+      <div>
+        <p class="section-label">A NOTE FOR YOU</p>
+        <h2 id="encouragement-heading">You’re doing better than you think.</h2>
+        <p id="encouragement-message" class="supporting-copy" aria-live="polite">Take a breath. Progress doesn’t have to be perfect to count.</p>
+      </div>
+      <button id="encouragement-button" class="button button-secondary" type="button">A little encouragement <span aria-hidden="true">↗</span></button>
+    </section>
+
+    <section class="card planner-card" aria-labelledby="planner-heading">
+      <div class="planner-heading-row">
+        <div>
+          <p class="section-label">YOUR NEXT CHAPTER</p>
+          <h2 id="planner-heading">What’s one little win?</h2>
+        </div>
+        <span class="sparkle" aria-hidden="true">✳</span>
+      </div>
+
+      <form id="win-form">
+        <label for="win-input">A step you’d like to take</label>
+        <div class="input-row">
+          <input id="win-input" name="win" type="text" maxlength="80" placeholder="e.g. Take a walk outside" autocomplete="off" required>
+          <button class="button button-primary" type="submit">Add to my list <span aria-hidden="true">+</span></button>
+        </div>
+        <p id="input-hint" class="input-hint" aria-live="polite">Your next win will show up here as you type.</p>
+      </form>
+
+      <div class="list-heading">
+        <h3>Little wins to come</h3>
+        <span id="win-count" class="count-badge" aria-live="polite">0 wins</span>
+      </div>
+      <ul id="win-list" class="win-list" aria-label="Your little wins"></ul>
+      <p id="empty-state" class="empty-state">Your list is a blank page. Add one small thing you’d like to do.</p>
+    </section>
+
+    <footer>Made for the days when little is more than enough <span aria-hidden="true">♥</span></footer>
+  </main>
+</body>
+</html>
