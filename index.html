@@ -5,17 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="North Star Studio creates thoughtful, user-friendly digital experiences with strong visual storytelling and responsive design."
+      content="Aoa Peace's web development portfolio, featuring responsive design, semantic HTML, accessible interfaces, and JavaScript projects."
     />
-    <title>North Star Studio | Home</title>
+    <title>Aoa Peace | Home</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,17 +24,17 @@
     <div class="page-shell">
       <header class="site-header">
         <div class="brand-wrap">
-          <p class="eyebrow">Creative Studio</p>
-          <a href="index.html" class="brand-link" aria-label="North Star home page">
-            <h1>North Star</h1>
+          <p class="eyebrow">Web Development Portfolio</p>
+          <a href="index.html" class="brand-link" aria-label="Aoa Peace home page">
+            <h1>Aoa Peace</h1>
           </a>
         </div>
 
         <nav class="site-nav" aria-label="Main navigation">
           <ul>
             <li><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About & Contact</a></li>
           </ul>
         </nav>
       </header>
@@ -41,16 +42,17 @@
       <main id="main-content" class="page-content">
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
-            <p class="eyebrow">Milestone 3 update</p>
-            <h2 id="hero-title">Thoughtful design that feels effortless on every screen.</h2>
+            <p class="eyebrow">Student developer · Building with purpose</p>
+            <h2 id="hero-title">I make the web clearer, more welcoming, and easier to use.</h2>
             <p>
-              We blend clear storytelling, concise strategy, and user-centered layouts to
-              create memorable digital experiences for brands and creative teams.
+              I’m Aoa, a web development student growing my skills in semantic HTML,
+              responsive CSS, accessibility, and JavaScript. This portfolio brings
+              together the projects and techniques I’m learning along the way.
             </p>
 
             <div class="hero-actions">
-              <a class="button primary" href="#projects">View work</a>
-              <a class="button secondary" href="contact.html">Start a project</a>
+              <a class="button primary" href="projects.html">View work</a>
+              <a class="button secondary" href="about.html#contact">Get in touch</a>
               <button
                 class="button secondary"
                 id="spotlight-toggle"
@@ -65,92 +67,87 @@
 
           <div class="hero-panel" id="spotlight" aria-label="Featured project summary">
             <div class="mini-card">
-              <span>Featured Focus</span>
-              <strong>Responsive web systems</strong>
+              <span>Currently learning</span>
+              <strong>Accessible, responsive web design</strong>
             </div>
             <div class="mini-details" id="spotlight-details">
-              <p>Design systems built to be flexible, clear, and easy to scale.</p>
+              <p>Thoughtful structure, flexible layouts, and interactions that work for everyone.</p>
             </div>
           </div>
         </section>
 
-        <section class="metrics-grid" aria-label="Studio metrics">
+        <section class="metrics-grid" aria-labelledby="skills-title">
+          <h2 id="skills-title" class="sr-only">What I bring to a project</h2>
           <article class="metric">
             <span class="metric-number">01</span>
             <h3>Responsive</h3>
-            <p>Layouts adapt smoothly from mobile devices to large desktop screens.</p>
+            <p>I build layouts that adapt from narrow mobile screens to desktop.</p>
           </article>
 
           <article class="metric">
             <span class="metric-number">02</span>
-            <h3>Organized</h3>
-            <p>Each section follows a system of rhythm, spacing, and visual hierarchy.</p>
+            <h3>Accessible</h3>
+            <p>I use semantic landmarks, clear labels, keyboard focus, and readable contrast.</p>
           </article>
 
           <article class="metric">
             <span class="metric-number">03</span>
-            <h3>Purposeful</h3>
-            <p>Color, typography, and structure work together to support clarity.</p>
+            <h3>Interactive</h3>
+            <p>I use JavaScript to make pages respond clearly to the people using them.</p>
           </article>
         </section>
 
         <section class="feature-layout" id="about" aria-labelledby="about-title">
           <div class="feature-copy">
-            <p class="eyebrow">Our approach</p>
-            <h2 id="about-title">Clear communication is the foundation of every strong digital experience.</h2>
+            <p class="eyebrow">My approach</p>
+            <h2 id="about-title">Good web experiences start with people, not pixels.</h2>
             <p>
-              Good design is not just about decoration. It is about guiding attention,
-              making content easier to scan, and helping users feel confident while they
-              explore a site.
+              I’m learning to pair clean structure with visual design, so information is
+              easy to find and every interaction feels intentional.
             </p>
             <p>
-              This milestone focuses on the essentials: a refined palette, intentional
-              spacing, strong content hierarchy, and reliable responsiveness across common
-              breakpoints.
+              My current toolkit includes HTML, CSS, and vanilla JavaScript. Each project
+              is a chance to practice, test, and improve.
             </p>
           </div>
 
           <aside class="feature-quote" aria-label="Design quote">
             <p>
-              “A well-structured layout should feel calm, direct, and easy to navigate at
-              any size.”
+              “Small details make a big difference when everyone can use your work.”
             </p>
           </aside>
         </section>
 
-        <section class="project-grid" id="projects" aria-labelledby="projects-title">
-          <h2 id="projects-title" class="sr-only">Featured projects</h2>
-
+        <section class="project-grid" aria-labelledby="projects-title">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-title">A few things I’ve been building.</h2>
+          </div>
           <article class="project-card">
-            <p class="eyebrow">Strategy</p>
-            <h3>Brand storytelling</h3>
-            <p>We align visual direction with business goals and audience needs.</p>
+            <p class="eyebrow">JavaScript · DOM</p>
+            <h3>Little Wins planner</h3>
+            <p>A small, responsive planner with an encouragement button, live preview, and a dynamic list you can update.</p>
+            <a class="text-link" href="homework-7/index.html">Explore the project <span aria-hidden="true">→</span></a>
           </article>
-
           <article class="project-card accent-card">
-            <p class="eyebrow">Design</p>
-            <h3>Multi-device layouts</h3>
-            <p>Pages retain clarity and balance while scaling down to small screens.</p>
-          </article>
-
-          <article class="project-card">
-            <p class="eyebrow">Delivery</p>
-            <h3>Clean implementation</h3>
-            <p>Modern HTML and CSS structure make content easier to maintain and extend.</p>
+            <p class="eyebrow">HTML · CSS</p>
+            <h3>Responsive portfolio</h3>
+            <p>This portfolio pairs a flexible layout with clear content hierarchy, keyboard-friendly controls, and a warm, consistent visual system.</p>
+            <a class="text-link" href="projects.html">See more projects <span aria-hidden="true">→</span></a>
           </article>
         </section>
 
         <section class="contact-banner" id="contact" aria-labelledby="contact-title">
           <div>
-            <p class="eyebrow">Let’s build</p>
-            <h2 id="contact-title">Need a polished web presence that feels right at every size?</h2>
+            <p class="eyebrow">Say hello</p>
+            <h2 id="contact-title">Have a question or want to connect?</h2>
           </div>
-          <a class="button primary" href="contact.html">Book a consultation</a>
+          <a class="button primary" href="about.html#contact">Contact me</a>
         </section>
       </main>
 
       <footer class="site-footer">
-        <p>North Star Studio © 2026</p>
+        <p>Aoa Peace · Learning and building on the web</p>
       </footer>
     </div>
   </body>

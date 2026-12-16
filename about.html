@@ -5,17 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Learn about North Star Studio and contact us for brand, design, and digital strategy support."
+      content="Learn about Aoa Peace, a web development student focused on responsive, accessible websites, and get in touch."
     />
-    <title>North Star Studio | About</title>
+    <title>Aoa Peace | About & Contact</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,49 +24,49 @@
     <div class="page-shell">
       <header class="site-header">
         <div class="brand-wrap">
-          <p class="eyebrow">Creative Studio</p>
-          <a href="index.html" class="brand-link" aria-label="North Star home page">
-            <h1>North Star</h1>
+          <p class="eyebrow">Web Development Portfolio</p>
+          <a href="index.html" class="brand-link" aria-label="Aoa Peace home page">
+            <h1>Aoa Peace</h1>
           </a>
         </div>
 
         <nav class="site-nav" aria-label="Main navigation">
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html" aria-current="page">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html" aria-current="page">About & Contact</a></li>
           </ul>
         </nav>
       </header>
 
       <main id="main-content" class="page-content">
         <section class="page-intro" aria-labelledby="about-title">
-          <p class="eyebrow">About</p>
-          <h2 id="about-title">We create thoughtful digital experiences for people who value clarity.</h2>
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">I’m Aoa, a student learning to build for the web.</h2>
           <p>
-            North Star Studio helps teams turn complex ideas into elegant interfaces that feel
-            familiar, polished, and easy to use. We focus on strategy, structure, and visual
-            refinement so every interaction supports the user’s goals.
+            I’m developing my skills one project at a time, from organizing semantic HTML
+            to styling responsive layouts and adding JavaScript interactions. I care about
+            making websites clear, welcoming, and usable with a keyboard as well as a mouse.
           </p>
         </section>
 
         <section class="values-grid" aria-label="Studio values">
           <article class="value-card">
             <span class="metric-number">01</span>
-            <h3>Strategy-first</h3>
-            <p>We start with the audience, the message, and the experience we want people to remember.</p>
+            <h3>Curious</h3>
+            <p>I like figuring out how a page works and finding a better way to build it.</p>
           </article>
 
           <article class="value-card">
             <span class="metric-number">02</span>
-            <h3>Accessible by default</h3>
-            <p>We design for keyboard navigation, readable contrast, clear labels, and inclusive interaction patterns.</p>
+            <h3>Accessibility-minded</h3>
+            <p>I practice keyboard navigation, readable contrast, clear labels, and inclusive interaction patterns.</p>
           </article>
 
           <article class="value-card">
             <span class="metric-number">03</span>
-            <h3>Design with intention</h3>
-            <p>Our layouts use rhythm, grouping, alignment, and consistency to increase confidence and understanding.</p>
+            <h3>Always learning</h3>
+            <p>Each assignment helps me strengthen my structure, visual design, and problem-solving skills.</p>
           </article>
         </section>
 
@@ -74,16 +75,66 @@
             <p class="eyebrow">Visual design</p>
             <h2 id="principles-title">Intentional layouts build trust.</h2>
             <p>
-              We use proximity to group related project information, helping users scan quickly and
-              recognize connections without extra effort. We also use similarity to reinforce pattern recognition,
-              using repeated card styling, spacing, and typography to make each section feel like part of the same system.
+              I use proximity to group related information so visitors can scan each section
+              and understand what belongs together. Repeated card styling, spacing, and
+              typography use similarity to create a consistent system across the site.
             </p>
+          </div>
+        </section>
+
+        <section class="contact-layout" id="contact" aria-labelledby="contact-title">
+          <div class="contact-details">
+            <p class="eyebrow">Get in touch</p>
+            <h2 id="contact-title">Let’s connect.</h2>
+            <p>
+              Have a question about my projects or want to share feedback? Leave a note
+              using the form. This portfolio demo validates your message in the browser;
+              it does not send or store it.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Send a message</h3>
+            <form class="contact-form" novalidate>
+              <fieldset class="contact-fieldset">
+                <legend>All fields are required</legend>
+                <div class="field">
+                  <label for="name">Your name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" />
+                  <p id="name-error" class="error-message" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email address</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
+                  <p id="email-error" class="error-message" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="project-type">What’s this about?</label>
+                  <select id="project-type" name="project-type" required aria-describedby="project-type-error">
+                    <option value="">Choose a topic</option>
+                    <option value="feedback">Portfolio feedback</option>
+                    <option value="question">A question</option>
+                    <option value="other">Something else</option>
+                  </select>
+                  <p id="project-type-error" class="error-message" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="message">Your message</label>
+                  <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+                  <p id="message-error" class="error-message" aria-live="polite"></p>
+                </div>
+              </fieldset>
+              <div class="form-actions">
+                <button type="submit" class="button primary">Check my message</button>
+              </div>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
           </div>
         </section>
       </main>
 
       <footer class="site-footer">
-        <p>North Star Studio © 2026</p>
+        <p>Aoa Peace · Learning and building on the web</p>
       </footer>
     </div>
   </body>

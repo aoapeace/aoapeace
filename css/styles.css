@@ -298,7 +298,7 @@ a:focus-visible {
   display: inline-flex;
   flex-direction: column;
   gap: var(--space-1);
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: var(--radius-sm);
   padding: var(--space-2) var(--space-3);
@@ -309,7 +309,7 @@ a:focus-visible {
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  opacity: 0.8;
+  opacity: 1;
 }
 
 .mini-card strong {
@@ -396,6 +396,35 @@ a:focus-visible {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.section-heading {
+  grid-column: 1 / -1;
+  max-width: 700px;
+}
+
+.project-meta {
+  color: var(--muted-strong);
+  font-size: 0.95rem;
+}
+
+.project-meta strong {
+  color: var(--primary);
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.text-link:hover {
+  color: var(--accent);
+}
+
 .project-card {
   min-height: 220px;
 }
@@ -406,6 +435,11 @@ a:focus-visible {
 
 .page-intro {
   padding: clamp(var(--space-3), 4vw, var(--space-5));
+}
+
+.page-intro p:last-child {
+  max-width: 68ch;
+  color: var(--muted);
 }
 
 .contact-banner {
@@ -440,6 +474,10 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   justify-content: center;
+}
+
+.contact-details p:last-child {
+  color: var(--muted);
 }
 
 .check-list {
@@ -549,6 +587,10 @@ textarea {
   color: var(--muted);
 }
 
+.site-footer p {
+  font-size: 0.9rem;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -607,6 +649,10 @@ textarea {
 
   .button {
     width: 100%;
+  }
+
+  .section-heading {
+    grid-column: auto;
   }
 
   .contact-banner {

@@ -26,6 +26,11 @@ if (form) {
       error: document.querySelector('#email-error'),
       requiredMessage: 'Please enter your email address.'
     },
+    'project-type': {
+      input: document.querySelector('#project-type'),
+      error: document.querySelector('#project-type-error'),
+      requiredMessage: 'Please choose a topic.'
+    },
     message: {
       input: document.querySelector('#message'),
       error: document.querySelector('#message-error'),
@@ -66,14 +71,21 @@ if (form) {
     return true;
   };
 
+  const clearStatus = () => {
+    status.textContent = '';
+    status.classList.remove('is-error-message', 'is-success-message');
+  };
+
   Object.entries(fields).forEach(([key, field]) => {
-    field.input.addEventListener('input', () => {
+    const handleFieldChange = () => {
       if (field.input.getAttribute('aria-invalid') === 'true') {
         validateField(key);
       }
-      status.textContent = '';
-      status.classList.remove('is-error-message', 'is-success-message');
-    });
+      clearStatus();
+    };
+
+    field.input.addEventListener('input', handleFieldChange);
+    field.input.addEventListener('change', handleFieldChange);
 
     field.input.addEventListener('blur', () => {
       if (field.input.value.trim() || field.input.getAttribute('aria-invalid') === 'true') {
@@ -95,7 +107,7 @@ if (form) {
       return;
     }
 
-    status.textContent = 'Thanks! Your form is valid. This demo does not send messages yet.';
+    status.textContent = 'Your message looks good. This demo does not send or store messages.';
     status.classList.add('is-success-message');
     status.classList.remove('is-error-message');
     form.reset();

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Aoa Peace's web development projects, including a JavaScript planner and an accessible responsive portfolio."
+    />
+    <title>Aoa Peace | Projects</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="brand-wrap">
+          <p class="eyebrow">Web Development Portfolio</p>
+          <a href="index.html" class="brand-link" aria-label="Aoa Peace home page">
+            <h1>Aoa Peace</h1>
+          </a>
+        </div>
+
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="about.html">About & Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main id="main-content" class="page-content">
+        <section class="page-intro" aria-labelledby="projects-title">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Projects that helped me grow.</h2>
+          <p>
+            Each project is a hands-on chance to practice a new skill, solve a small
+            problem, and make the experience better for the person using it.
+          </p>
+        </section>
+
+        <section class="project-grid projects-page-grid" aria-label="Project details">
+          <article class="project-card">
+            <p class="eyebrow">JavaScript · DOM manipulation</p>
+            <h3>Little Wins planner</h3>
+            <p>
+              A small, responsive planner for celebrating everyday progress. Add and
+              remove list items, see a live preview, and get a little encouragement.
+            </p>
+            <p class="project-meta"><strong>Practiced:</strong> event listeners, DOM updates, forms, and responsive CSS.</p>
+            <a class="text-link" href="homework-7/index.html">Open the Little Wins project <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="project-card accent-card">
+            <p class="eyebrow">HTML · CSS · Accessibility</p>
+            <h3>Personal portfolio</h3>
+            <p>
+              A three-page portfolio with semantic structure, keyboard-friendly
+              navigation, responsive layouts, and a consistent type and color system.
+            </p>
+            <p class="project-meta"><strong>Practiced:</strong> page structure, visual hierarchy, contrast, and mobile-first thinking.</p>
+            <a class="text-link" href="index.html">Return to the home page <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="project-card">
+            <p class="eyebrow">JavaScript · Form validation</p>
+            <h3>Accessible contact form</h3>
+            <p>
+              A contact form that checks required information, identifies invalid
+              entries with clear messages, and moves keyboard focus to the first error.
+            </p>
+            <p class="project-meta"><strong>Practiced:</strong> input validation, accessible error states, and live status updates.</p>
+            <a class="text-link" href="about.html#contact">Try the form <span aria-hidden="true">→</span></a>
+          </article>
+        </section>
+
+        <section class="contact-banner" aria-labelledby="next-title">
+          <div>
+            <p class="eyebrow">More to come</p>
+            <h2 id="next-title">I’m always learning something new.</h2>
+          </div>
+          <a class="button primary" href="about.html#contact">Get in touch</a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Aoa Peace · Learning and building on the web</p>
+      </footer>
+    </div>
+  </body>
+</html>
